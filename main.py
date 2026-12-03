@@ -7,12 +7,11 @@ set_site_information(
     description="A website that recommends video games based on genre, platform, and multiplayer preferences.",
     sources="Created using Python and the Drafter library.",
     planning=[
-        "planning.docx",
-        "design.docx"
+        "Copy of CS1 Final Project 0_ Pick a Problem (5).docx",
+        "Copy of CS1 Final Project 1_ Design (2).docx"
     ],
     links=[
-        "https://docs.google.com/document/d/1iyPYtaattIEXf6_q2tckGRXXW6qlqopNzrsOyaP_uk0/edit",
-        "https://docs.google.com/document/d/13gpaOdGKijB_k4sh4vGotj1ypl9es86kRcm19k4x9VM/edit"
+        "https://github.com/jakoch25/Game-Picker-Site"
     ]
 )
 
@@ -83,8 +82,6 @@ def find_games(state: State):
 
 
 # HOME PAGE
-
-@route
 
 @route
 def index(state: State) -> Page:
