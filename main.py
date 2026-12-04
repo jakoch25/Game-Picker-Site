@@ -139,7 +139,8 @@ def picker(state: State) -> Page:
         ]),
 
         Button("Find Games", "save_preferences"),
-        Link("Back to Home", "back_home")
+        LineBreak(),
+        Link("Back to Home", "index")
     ])
 
 
@@ -326,6 +327,7 @@ def favorites(state: State) -> Page:
             )
 
     content.append(Link("Back to All Games", "all_games"))
+    content.append(LineBreak())
     content.append(Link("Back to Home", "index"))
 
     return Page(state, content)
