@@ -186,6 +186,7 @@ def results(state: State) -> Page:
             )
 
     content.append(Link("Try Again", "picker"))
+    content.append(LineBreak())
     content.append(Link("Back to Home", "index"))
 
     return Page(state, content)
@@ -259,7 +260,9 @@ def game_details(state: State, game_name: str) -> Page:
                     [Argument("game_name", game.name)]
                 ),
 
+                LineBreak(),
                 Link("Back to All Games", "all_games"),
+                LineBreak(),
                 Link("Back to Home", "index")
             ])
 
@@ -268,16 +271,6 @@ def game_details(state: State, game_name: str) -> Page:
         Paragraph("Sorry, that game was not found."),
         Link("Back to All Games", "all_games")
     ])
-
-
-# BACK TO HOME
-
-@route
-def back_home(state: State, genre: str,
-              platform: str, multiplayer: str) -> Page:
-
-    return index(state)
-
 
 # ADD FAVORITE
 
